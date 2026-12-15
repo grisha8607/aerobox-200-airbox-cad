@@ -1,0 +1,175 @@
+{
+  "status": "Original portfolio concept, not validated for road use",
+  "units": "millimetres",
+  "parts": {
+    "01-base": {
+      "label": "Lower housing | dirty side",
+      "volume_mm3": 458809.839,
+      "bounds_mm": [
+        -138.0,
+        110.0,
+        -91.0,
+        91.0,
+        0.0,
+        54.0
+      ]
+    },
+    "02-lid": {
+      "label": "Upper housing | clean side",
+      "volume_mm3": 334240.4,
+      "bounds_mm": [
+        -110.0,
+        148.0,
+        -80.0,
+        80.0,
+        54.0,
+        120.0
+      ]
+    },
+    "03-gasket": {
+      "label": "Perimeter gasket",
+      "volume_mm3": 13963.666,
+      "bounds_mm": [
+        -99.8,
+        99.8,
+        -69.8,
+        69.8,
+        49.0,
+        52.0
+      ]
+    },
+    "04-filter-frame": {
+      "label": "Cartridge frame",
+      "volume_mm3": 94120.283,
+      "bounds_mm": [
+        -96.0,
+        96.0,
+        -66.0,
+        66.0,
+        52.0,
+        74.0
+      ]
+    },
+    "05-filter-media": {
+      "label": "28 pleats | simplified media",
+      "volume_mm3": 16305.098,
+      "bounds_mm": [
+        -88.9,
+        88.9,
+        -58.9,
+        58.9,
+        54.22,
+        70.0
+      ]
+    },
+    "06-cap-screw-1": {
+      "label": "M5 concept cap screw 1",
+      "volume_mm3": 605.337,
+      "bounds_mm": [
+        -105.6,
+        -96.4,
+        -75.6,
+        -66.4,
+        42.2,
+        64.7
+      ]
+    },
+    "07-insert-1": {
+      "label": "Concept insert 1",
+      "volume_mm3": 490.088,
+      "bounds_mm": [
+        -105.0,
+        -97.0,
+        -75.0,
+        -67.0,
+        36.0,
+        52.0
+      ]
+    },
+    "06-cap-screw-2": {
+      "label": "M5 concept cap screw 2",
+      "volume_mm3": 605.337,
+      "bounds_mm": [
+        -105.6,
+        -96.4,
+        66.4,
+        75.6,
+        42.2,
+        64.7
+      ]
+    },
+    "07-insert-2": {
+      "label": "Concept insert 2",
+      "volume_mm3": 490.088,
+      "bounds_mm": [
+        -105.0,
+        -97.0,
+        67.0,
+        75.0,
+        36.0,
+        52.0
+      ]
+    },
+    "06-cap-screw-3": {
+      "label": "M5 concept cap screw 3",
+      "volume_mm3": 605.337,
+      "bounds_mm": [
+        96.4,
+        105.6,
+        -75.6,
+        -66.4,
+        42.2,
+        64.7
+      ]
+    },
+    "07-insert-3": {
+      "label": "Concept insert 3",
+      "volume_mm3": 490.088,
+      "bounds_mm": [
+        97.0,
+        105.0,
+        -75.0,
+        -67.0,
+        36.0,
+        52.0
+      ]
+    },
+    "06-cap-screw-4": {
+      "label": "M5 concept cap screw 4",
+      "volume_mm3": 605.337,
+      "bounds_mm": [
+        96.4,
+        105.6,
+        66.4,
+        75.6,
+        42.2,
+        64.7
+      ]
+    },
+    "07-insert-4": {
+      "label": "Concept insert 4",
+      "volume_mm3": 490.088,
+      "bounds_mm": [
+        97.0,
+        105.0,
+        67.0,
+        75.0,
+        36.0,
+        52.0
+      ]
+    }
+  },
+  "interference_mm3": {},
+  "count": 13,
+  "checks": {
+    "valid_brep_solids": 13,
+    "pairwise_tests": 78,
+    "no_pairwise_interior_overlap": true
+  },
+  "assembly_bounds_mm": [
+    286.0,
+    182.0,
+    120.0
+  ],
+  "step_round_trip_solids": 13
+}
